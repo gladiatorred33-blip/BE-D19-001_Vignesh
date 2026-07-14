@@ -1,0 +1,22 @@
+{"level":"info","message":"🚀 Server successfully spun up on http://localhost:3000","timestamp":"2026-07-14 17:24:32"}
+{"level":"info","message":"Incoming Request: GET /api/health","timestamp":"2026-07-14 17:31:25"}
+{"level":"info","message":"Health Check API hit - System Status: UP","timestamp":"2026-07-14 17:31:25"}
+{"level":"info","message":"Incoming Request: GET /api/employees","timestamp":"2026-07-14 17:32:21"}
+{"level":"info","message":"Incoming Request: GET /api/performance-test","timestamp":"2026-07-14 17:33:19"}
+{"level":"info","message":"Performance check metric resolved in: 159.04ms","timestamp":"2026-07-14 17:33:19"}
+{"level":"info","message":"Incoming Request: GET /api/health","timestamp":"2026-07-14 17:39:37"}
+{"level":"info","message":"Health Check API hit - System Status: UP","timestamp":"2026-07-14 17:39:37"}
+{"level":"info","message":"Incoming Request: GET /api/employees","timestamp":"2026-07-14 17:39:37"}
+{"level":"info","message":"Incoming Request: POST /api/employees","timestamp":"2026-07-14 17:39:38"}
+{"level":"info","message":"Success: Employee registered with ID 3","timestamp":"2026-07-14 17:39:38"}
+{"level":"info","message":"Incoming Request: POST /api/employees","timestamp":"2026-07-14 17:39:38"}
+{"level":"warn","message":"Failed to create employee: Missing structural fields","timestamp":"2026-07-14 17:39:38"}
+{"level":"info","message":"Incoming Request: GET /api/performance-test","timestamp":"2026-07-14 17:39:38"}
+{"level":"info","message":"Performance check metric resolved in: 165.89ms","timestamp":"2026-07-14 17:39:39"}
+{"level":"info","message":"🚀 Server successfully spun up on http://localhost:3000","timestamp":"2026-07-14 17:44:14"}
+{"level":"info","message":"Incoming Request: GET /api/health","timestamp":"2026-07-14 17:44:19"}
+{"level":"info","message":"Health Check API hit - System Status: UP","timestamp":"2026-07-14 17:44:19"}
+{"level":"info","message":"Incoming Request: GET /api/performance-test","timestamp":"2026-07-14 17:45:14"}
+{"level":"info","message":"Performance check metric resolved in: 152.58ms","timestamp":"2026-07-14 17:45:14"}
+{"level":"info","message":"Incoming Request: POST /api/employees","timestamp":"2026-07-14 17:48:31"}
+{"level":"info","message":"Success: Employee registered with ID 3","timestamp":"2026-07-14 17:48:31"}
